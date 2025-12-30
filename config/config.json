@@ -1,0 +1,6 @@
+{
+  "store": { "type": "redis", "redis_addr": "redis:6379" },
+  "per_client": { "refill_rate": 10, "capacity": 20, "burst": 20 },
+  "per_endpoint": { "/api/resource": { "refill_rate": 5, "capacity": 10, "burst": 10 } },
+  "store_latency_ms": 50
+}
